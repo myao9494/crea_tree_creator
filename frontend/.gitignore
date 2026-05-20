@@ -1,0 +1,33 @@
+# =============================================================================
+# frontend/.gitignore
+#
+# 注意: dist/ は会社環境（npm 不可）への配信用に Git 管理対象とする。
+#       ルートの .gitignore で frontend/dist/ を意図的に除外していない。
+# =============================================================================
+
+# ログ
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# node_modules（会社では npm install 不可のため Git 管理不要）
+node_modules
+
+# ビルド中間成果物（dist/ 本体は除外しない）
+dist-ssr
+*.local
+
+# エディタ
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
